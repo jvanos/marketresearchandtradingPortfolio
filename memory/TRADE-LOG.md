@@ -11,6 +11,9 @@ No positions yet. Bot launches tomorrow.
 |---|---|---|---|---|---|---|---|---|
 | 2026-11-23 | XLV | buy | 11 | $178.36 | 7% trail GTC (~$165.9) | $195 | 1.3:1 | Staged redeploy, defensive leader, top ETF inflows |
 | 2026-11-23 | VTV | buy | 9 | $217.55 | 7% trail GTC (~$202.3) | $235 | 1.1:1 | Staged redeploy, value leader near records |
+| 2026-11-30 | XLV | buy | 16 | $183.97 | 7% trail GTC (~$171.1) | $198 | 1.1:1 | Add; #1 defensive by breadth, top inflows |
+| 2026-11-30 | VTV | buy | 13 | $224.1 | 7% trail GTC (~$208.4) | $240 | 1.0:1 | Add; broad value leader |
+| 2026-11-30 | XLU | buy | 55 | $43.67 | 7% trail GTC (~$40.6) | $46.7 | 1.0:1 | New starter; utilities top-30% momentum, diversifies defensive sleeve |
 
 ## 2026-11-09 — Market Open Trades
 - No new buys (research decision: HOLD into Tue CPI; NVDA/Huang headline risk).
@@ -408,3 +411,9 @@ No positions yet. Bot launches tomorrow.
 | XLV | 23 | $181.81 | $184.46 | +0.43% | +61.05 (+1.5%) | $172.32 / $172.29 |
 
 **Notes:** Up +$165 (+0.31%) on half-day; VTV +1.4%, SCHD +1.5% led. No trades today; 5/8 buys this week. 9 lines (3 fractional remnants), cash 64.5% — below 75-90% target. All core positions green. Phase P&L on $55,008.02 basis. Day P&L vs prior EOD $54,162.75.
+
+## 2026-11-30 — Market Open Trades
+- BUY XLV 16 @ ~$183.97 (fills slow, partial then full); stop 7% trail GTC; target $198; R:R ~1.1:1. Thesis: #1 defensive by breadth, top Nov inflows, #1 weekly model.
+- BUY VTV 13 @ ~$224.1; stop 7% trail GTC; target $240; R:R ~1:1. Thesis: broad value leader, avoids single-name binaries.
+- BUY XLU 55 @ ~$43.67; stop 7% trail GTC; target $46.7; R:R ~1:1. Thesis: utilities entering top-30% momentum, diversifies defensive sleeve.
+- All stops confirmed live. 3/8 buys this week. Deployment ~48%; remaining staging around Fri jobs / Dec 9 FOMC.
