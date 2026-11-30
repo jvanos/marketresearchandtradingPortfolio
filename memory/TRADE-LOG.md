@@ -417,3 +417,20 @@ No positions yet. Bot launches tomorrow.
 - BUY VTV 13 @ ~$224.1; stop 7% trail GTC; target $240; R:R ~1:1. Thesis: broad value leader, avoids single-name binaries.
 - BUY XLU 55 @ ~$43.67; stop 7% trail GTC; target $46.7; R:R ~1:1. Thesis: utilities entering top-30% momentum, diversifies defensive sleeve.
 - All stops confirmed live. 3/8 buys this week. Deployment ~48%; remaining staging around Fri jobs / Dec 9 FOMC.
+
+## 2026-11-30 — EOD Snapshot (Day N/A, Monday)
+**Portfolio:** $54,126.76 | **Cash:** $26,767.09 (49.5%) | **Day P&L:** -$201.46 (-0.37%) | **Phase P&L:** -$881.26 (-1.60%)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| COWZ | 0.03 | $69.69 | $69.04 | -0.42% | -0.02 (-0.9%) | none (remnant) |
+| EWG | 0.02 | $41.67 | $40.22 | -0.74% | -0.03 (-3.5%) | none (remnant) |
+| FLJP | 0.936 | $37.77 | $38.40 | +0.79% | +0.59 (+1.7%) | none (remnant) |
+| REZ | 1 | $94.98 | $94.72 | -1.34% | -0.26 (-0.3%) | $91.31 |
+| SCHD | 100 | $35.95 | $35.46 | -0.59% | -49.00 (-1.4%) | $33.68 |
+| SGOV | 20 | $100.49 | $100.72 | +0.01% | +4.57 (+0.2%) | $95.68 |
+| VTV | 31 | $221.50 | $223.30 | -0.22% | +55.92 (+0.8%) | $208.54 / $209.12 x2 |
+| XLP | 57 | $91.26 | $91.21 | -1.59% | -2.66 (-0.1%) | $88.81/$86.94/$86.37 |
+| XLU | 55 | $43.67 | $43.56 | -0.39% | -6.16 (-0.3%) | $40.65 |
+| XLV | 39 | $182.62 | $183.30 | -0.49% | +26.59 (+0.7%) | $171.61 / $172.29 / $172.32 |
+
+**Notes:** Down -$201 (-0.37%); defensives sold off (XLP -1.6%, REZ -1.3%). 3 buys at open (XLV 16, VTV 13, XLU 55; 3/8 buys this week), each with 7% trail GTC. 10 lines (3 fractional remnants), cash 49.5% — deployed ~50%, below 75-90% target; staging more around Fri jobs / Dec 9 FOMC. Phase P&L on $55,008.02 basis. Day P&L vs prior EOD $54,328.22.
