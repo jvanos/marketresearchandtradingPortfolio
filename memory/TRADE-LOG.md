@@ -21,3 +21,20 @@ No positions yet. Bot launches tomorrow.
 - BUY XLP 16 @ ~$91.05 (total 73 sh); stop 7% trail GTC (live); target ~$97; R:R ~1:1. Thesis: #1 defensive 1-mo momentum, leading shelter, favorable flows.
 - BUY XLV 7 @ ~$183.52 (total 46 sh); stop 7% trail GTC (live); target ~$196; R:R ~1:1. Thesis: top Nov inflows, YTD #2; small add to avoid over-weight.
 - Gate: tape green at open, tight spreads, futures +0.3%. XLU/AI/energy/metals skipped per plan. Deployment ~50% -> ~55%; dry powder kept for Fri NFP / Dec 9 FOMC. Weekly buys: 5/8 (Mon 3 + Tue 2).
+
+## 2026-12-01 — EOD Snapshot (Day N/A, Tuesday)
+**Portfolio:** $53,999.73 | **Cash:** $24,025.61 (44.5%) | **Day P&L:** -$127.03 (-0.23%) | **Phase P&L:** -$1,008.29 (-1.83%)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| COWZ | 0.03 | $69.69 | $69.07 | +0.04% | -0.02 (-0.9%) | none (remnant) |
+| EWG | 0.02 | $41.67 | $40.42 | +0.50% | -0.03 (-3.0%) | none (remnant) |
+| FLJP | 0.936 | $37.77 | $38.79 | +1.02% | +0.95 (+2.7%) | none (remnant) |
+| REZ | 1 | $94.98 | $93.78 | -0.99% | -1.20 (-1.3%) | $91.31 |
+| SCHD | 100 | $35.95 | $35.36 | -0.23% | -59.00 (-1.6%) | $33.68 |
+| SGOV | 20 | $100.49 | $100.40 | -0.30% | -1.72 (-0.1%) | $95.68 |
+| VTV | 31 | $221.50 | $223.84 | +0.24% | +72.66 (+1.1%) | $208.99 / $209.12 x2 |
+| XLP | 73 | $91.21 | $90.52 | -0.76% | -50.47 (-0.8%) | $84.77 / $86.37 / $86.94 / $88.81 |
+| XLU | 55 | $43.67 | $43.89 | +0.76% | +11.99 (+0.5%) | $40.83 |
+| XLV | 46 | $182.76 | $181.22 | -1.14% | -70.66 (-0.8%) | $171.59 / $171.61 / $172.29 / $172.32 |
+
+**Notes:** Down -$127 (-0.23%); XLV -1.1% and XLP -0.8% lagged, XLU +0.8% led. 2 buys at open (XLP 16, XLV 7), each with 7% trail GTC; 5/8 buys this week. 10 lines (3 fractional remnants), cash 44.5% — deployed ~55%, below 75-90% target; dry powder held for Fri NFP / Dec 9 FOMC. Phase P&L on $55,008.02 basis. Day P&L vs prior EOD $54,126.76.
