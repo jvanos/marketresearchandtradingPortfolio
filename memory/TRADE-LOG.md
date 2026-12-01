@@ -14,3 +14,8 @@ No positions yet. Bot launches tomorrow.
 | 2026-11-30 | XLV | buy | 16 | $183.97 | 7% trail GTC (~$171.1) | $198 | 1.1:1 | Add; #1 defensive by breadth, top inflows |
 | 2026-11-30 | VTV | buy | 13 | $224.1 | 7% trail GTC (~$208.4) | $240 | 1.0:1 | Add; broad value leader |
 | 2026-11-30 | XLU | buy | 55 | $43.67 | 7% trail GTC (~$40.6) | $46.7 | 1.0:1 | New starter; utilities top-30% momentum, diversifies defensive sleeve |
+
+## 2026-12-01 — Market Open Trades
+- BUY XLP 16 @ ~$91.05 (total 73 sh); stop 7% trail GTC (live); target ~$97; R:R ~1:1. Thesis: #1 defensive 1-mo momentum, leading shelter, favorable flows.
+- BUY XLV 7 @ ~$183.52 (total 46 sh); stop 7% trail GTC (live); target ~$196; R:R ~1:1. Thesis: top Nov inflows, YTD #2; small add to avoid over-weight.
+- Gate: tape green at open, tight spreads, futures +0.3%. XLU/AI/energy/metals skipped per plan. Deployment ~50% -> ~55%; dry powder kept for Fri NFP / Dec 9 FOMC. Weekly buys: 5/8 (Mon 3 + Tue 2).
