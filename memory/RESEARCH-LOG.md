@@ -73,3 +73,40 @@ TRADE or HOLD (default HOLD if no edge)
 
 ### Decision
 **DEPLOY (small, conditional) — continue the staged redeploy per the Monday plan.** Regime is supportive (VIX ~20, green tape, defensives leading 1-mo + YTD), the book is leader-aligned and fully stop-protected, and deployment at **50.5% remains the dominant drag**. The disciplined-aggressive move is to make **1-2 small momentum-aligned adds at the open/midday — XLP first (best recent momentum), then a smaller XLV tranche — lifting deployment toward ~55-60%**, each with a **7% trailing-stop GTC**, while **retaining dry powder into Fri's NFP and the Dec 9 FOMC.** **Gate at execution:** proceed only if the tape holds green through the first 30-60 min AND the 10am ISM/JOLTS don't shock; if it reverses red or data disappoints, place only the XLP tranche (or stand down) and reassess. **Do NOT add XLU** (weak flows/weakest momentum) and do NOT chase AI/semis, energy, or metals. 3/8 weekly buys used — room for the planned adds. *(Market-open routine executes; this entry sets the plan.)* Patience has banked the clarity — now stage, don't sprint.
+
+## 2026-12-02 — Pre-market Research (Wednesday — HAWKISH yield breakout: 10yr >5%, DXY 20-mo high, oil up on Hormuz; ADP 8:15am, Fri NFP + Dec 9 FOMC; leadership rotating defensives→comm-svcs/discretionary)
+
+### Account (live, PA358Z3OS)
+- Equity: $54,141.59 | Cash: $24,025.60 (44.4%) | Buying power: $24,025.60 (1x, no margin)
+- Long MV $30,115.99 = **55.6% deployed** (ex-SGOV $2,008 T-bill → true-risk long ~$28,108 = **51.9%**). Still below 75-90% band — staged underdeployment.
+- Overnight: +$164.73 (+0.31%) vs last_equity $53,976.86.
+- Phase P&L: on $55,008.02 basis → **-$866 (-1.57%)**.
+- **10 lines (7 whole + 3 fractional remnants). ALL whole-share holds fully stop-protected** (order legs verified = share counts): XLV 46 (171.59/171.61/172.29/172.32), VTV 31 (208.99/209.12 x2), XLP 73 (84.77/86.37/86.94/88.81@5%), XLU 55 (40.83), SCHD 100 (33.68), SGOV 20 (95.68@5%), REZ 1 (91.31@5%). Remnants COWZ .03 / EWG .02 / FLJP .936 (~$39) unstopped — Alpaca rejects fractional trails; trivial.
+- Holdings: XLV $8,404 (15.5%), VTV $6,939 (12.8%), XLP $6,658 (12.3%), SCHD $3,558 (6.6%), XLU $2,415 (4.5%), SGOV $2,008 (T-bill), REZ/remnants trivial. No line near 20% cap.
+- P&L on holds: VTV +1.1%, XLU +0.5% green; XLV -0.03%, XLP -0.002% flat; SGOV -0.07%, REZ -1.3%, SCHD -1.0% soft. None past -7% cut; none whole-position >=+15% tighten. Weekly buys: **5/8 used** (Mon XLV16/VTV13/XLU55 + Tue XLP16/XLV7). 3 left.
+
+### Market Context
+- **HAWKISH MACRO SHIFT — rates break higher.** **10yr Treasury 5.066% (briefly 5.076%), ABOVE 5% and rising; 2yr 4.84%, 30yr 5.42%.** Drivers: resilient US data, higher oil, risk-on equities, and growing expectations the **Fed AND ECB could HIKE in December.** Restrictive borrowing conditions intact. This is the key new development vs yesterday.
+- **USD strong: DXY ~104.7, near 20-21 month high** (+0.3%), on stronger data + higher yields + hawkish Fed repricing.
+- **Tape slightly red:** S&P fut **7,394 (-0.28%)**; AI/semis mixed-to-soft premarket (MU -3.1%, AMD -3.4%, NVDA -2.0%). **VIX 19.5** — calm, holds <20 (no fear gate), but yields are the pressure, not vol.
+- **Oil UP: WTI ~$86-87 (jumped +4.6% Tue), Brent ~$95** on **Strait of Hormuz tanker attacks / Gulf-infra threats** (geopolitical premium) vs 2027-glut counterweight. **Energy theme exited (rule 11) — no re-entry / no chasing the pop.**
+- **Metals: gold ~$3,620-3,650, silver ~$43-44, copper ~$5.64** — gold capped by higher yields/USD. **Metals theme exited (rule 11); stay out.**
+- **Econ calendar:** 8:15am ADP (Nov, ~75-80k exp vs 86k prior) = today's binary; 10:30am EIA crude. **Fri Dec 4 Nov NFP** = week's main data event. **Dec 8-9 FOMC** (Dec 10 CPI after). AMC today: CRM, SNOW. BMO: BMO, BNS, DLTR, M (no held names).
+- **Sector momentum ROTATING.** 1-mo leaders now **Communication Services (+7 to +11%) and Consumer Discretionary (+4-5%)** — a risk-on/relief rotation; IT still weakest (-8 to -14% 1-mo). YTD: Energy +38%, Real Estate +9%, IT +7.5%, Industrials +7.5%. **Defensive (XLP/XLV) price momentum cooling** vs 2 wks ago, though still attract inflows (SMH, KRE, XLF, XLV, XLP positive money flow).
+- **Held-ticker read:** **XLV = strongest sector preference** (defensive earnings, limited AI, ~19x fwd) — favorable. **VTV = favorable** (value rotation from pricey growth if high rates persist; ~17.5x fwd, no bond-proxy rate sensitivity). **SCHD** strong flows ($3.9B Nov) but near-record → reversal risk; hold. **XLP** "priced for perfection" — valuation caps upside; caution on adds. **XLU = most rate-sensitive** + weakest momentum — do NOT add into a >5% 10yr. **REZ** (resi REIT) also rate-pressured.
+
+### Trade Ideas
+1. **HOLD / stand down on new buys today (primary).** The yield breakout above 5% with hawkish Fed/ECB repricing — right before Fri NFP and the Dec 9 FOMC — is the wrong backdrop to spend scarce dry powder on rate-sensitive defensives. Red futures + rotation away from defensives reinforce patience. Book is fully stop-protected, no thesis broken, no -7% breach. Keep the ~44% cash as a cushion into the two binaries; redeploy with better clarity after NFP.
+2. **VTV add — ONLY high-conviction conditional add (secondary).** Value is the one sleeve that *benefits* from the high-rate regime (rotation out of expensive growth) and carries no bond-proxy sensitivity. If the market-open routine sees a clearly green tape AND yields stabilize (10yr not pressing higher) after ADP, a small **~10-12 sh (~$2.2-2.7k)** VTV add is justified, 7% trail GTC, target ~$240, R:R ~1:1. Otherwise skip.
+- **XLV — hold; add only if VTV fills and tape is firmly green.** Strongest sector pref but already largest line (15.5%); keep any add tiny.
+- **Do NOT add:** XLU / REZ (rate-sensitive into 10yr >5%), XLP (priced for perfection), AI/semis (soft premarket, rule-11), energy (Hormuz pop, theme exited), metals/crypto (exited). No single-name speculative movers.
+
+### Risk Factors
+- **10yr >5% and rising** = the dominant risk; pressures rate-sensitive defensives (XLU, REZ, bond-proxy XLP/SCHD) and caps equity multiples broadly. A hot ADP/NFP could push yields higher still.
+- **Two live binaries this week** (Fri NFP, Dec 9 FOMC with Dec hike now in play) — stage, don't dump; dry powder is the right posture.
+- **Leadership rotating out of defensives** → our book's relative tailwind is weakening; watch for defensive underperformance if risk-on persists.
+- **Oil +Hormuz geopolitical tail** (two-way): escalation = inflation/yield pressure; de-escalation = relief pop. Not a position for us (theme exited), but a broad-tape swing factor.
+- **Thin post-holiday-week liquidity**; scale into any fill, no chasing.
+
+### Decision
+**HOLD — no new buys planned today (default: patience > activity).** The decisive change since yesterday is the **10yr breaking above 5% with the Fed/ECB now expected to HIKE in December** — a restrictive, rate-sensitive-unfriendly backdrop that lands right before Fri NFP and the Dec 9 FOMC. Spending limited dry powder now on defensives — several of which (XLU, REZ, XLP, SCHD) are exactly the rate-sensitive/bond-proxy names a yield breakout punishes — is poor timing. The book is leader-adjacent, fully stop-protected, no thesis broken and no -7% breach, so there is nothing forcing action. Holding ~44% cash is a cushion into two binaries, not just a drag, in this regime. **Only conditional add** the market-open routine should consider: a **small VTV tranche** (value is the one sleeve that benefits from high rates) **IF the tape is clearly green AND yields stabilize after ADP** — otherwise stand down entirely. **Do NOT add XLU/REZ/XLP** (rate-sensitive / priced for perfection) and do NOT chase AI/semis, energy, or metals. 5/8 weekly buys used (3 left) — ample room, no urgency to use them. Redeploy with conviction after NFP clears the rate path. *(Market-open routine executes; this entry sets the plan.)*
