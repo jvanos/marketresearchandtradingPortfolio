@@ -55,3 +55,20 @@ No positions yet. Bot launches tomorrow.
 | XLV | 46 | $182.76 | $183.84 | +1.69% | +49.86 (+0.6%) | $172.00 x2 / $172.29 / $172.32 |
 
 **Notes:** Up +$306 (+0.57%); XLV +1.7%, XLU +1.4%, XLP +1.3% led. No trades today; 5/8 buys this week. 10 lines (3 fractional remnants), cash 44.2% — deployed ~56%, below 75-90% target; dry powder held for Fri NFP / Dec 9 FOMC. Phase P&L on $55,008.02 basis. Day P&L vs prior EOD $53,999.73.
+
+## 2026-12-03 — EOD Snapshot (Day N/A, Thursday)
+**Portfolio:** $54,260.77 | **Cash:** $24,025.60 (44.3%) | **Day P&L:** -$44.81 (-0.08%) | **Phase P&L:** -$747.25 (-1.36%)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| COWZ | 0.03 | $69.69 | $69.73 | +0.22% | +0.00 (+0.1%) | none (remnant) |
+| EWG | 0.02 | $41.67 | $40.55 | +0.03% | -0.02 (-2.7%) | none (remnant) |
+| FLJP | 0.936 | $37.77 | $39.21 | +0.62% | +1.35 (+3.8%) | none (remnant) |
+| REZ | 1 | $94.98 | $95.60 | +0.83% | +0.62 (+0.7%) | $91.31 |
+| SCHD | 100 | $35.95 | $35.60 | -0.00% | -35.06 (-1.0%) | $33.68 |
+| SGOV | 20 | $100.49 | $100.43 | +0.01% | -1.20 (-0.1%) | $95.68 |
+| VTV | 31 | $221.50 | $225.45 | +0.14% | +122.57 (+1.8%) | $210.58 x3 |
+| XLP | 73 | $91.21 | $91.70 | +0.03% | +35.67 (+0.5%) | $85.48 / $86.37 / $86.94 / $88.81 |
+| XLU | 55 | $43.67 | $44.59 | +0.20% | +50.49 (+2.1%) | $41.64 |
+| XLV | 46 | $182.76 | $182.52 | -0.72% | -10.86 (-0.1%) | $172.00 x2 / $172.29 / $172.32 |
+
+**Notes:** Down -$45 (-0.08%); XLV -0.7% only real drag, rest flat/slightly up. No trades today; 5/8 buys this week. 10 lines (3 fractional remnants), cash 44.3% — deployed ~56%, below 75-90% target; dry powder held for Fri NFP / Dec 9 FOMC. Phase P&L on $55,008.02 basis. Day P&L vs prior EOD $54,305.58.
