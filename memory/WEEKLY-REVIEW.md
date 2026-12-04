@@ -396,3 +396,69 @@ Cash $35,022.45 (64.5%); ~35.5% deployed vs 75-90% target.
 
 ### Overall Grade: C-
 (+1.2% but -4.4% vs S&P; no errors or losses, but 65% cash and no execution of staged redeploy.)
+
+## Week ending 2026-12-04
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $54,328.22 (Nov 27 EOD log) |
+| Ending portfolio | $54,480.84 (live acct; EOD log $54,462.02) |
+| Week return | +$152.62 (+0.28%); phase -$527.18 (-0.96% vs $55,008.02) |
+| S&P 500 week | -0.01% (7,297.49 -> 7,297.07; AI selloff Fri erased week's gains) |
+| Bot vs S&P | +0.3% (edged) |
+| Trades | 5 buys, 0 exits (W:0 / L:0 / open:5 adds) |
+| Win rate | n/a (no closed trades) |
+| Best trade | XLV 46 +1.4% open (VTV +1.8%) |
+| Worst trade | SCHD 100 -0.7% open |
+| Profit factor | n/a (no closed trades) |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|---|---|---|---|---|
+| none | — | — | — | No stop-outs or manual exits |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|---|---|---|---|---|
+| VTV 31 | $221.50 | $225.45 | +$122.57 (+1.8%) | $211.04 x3 |
+| XLV 46 | $182.76 | $185.38 | +$120.70 (+1.4%) | $173.16 x4 |
+| XLP 73 | $91.21 | $92.62 | +$102.83 (+1.5%) | $87.19 x3 / $89.06 |
+| XLU 55 | $43.67 | $44.41 | +$40.59 (+1.7%) | $41.76 |
+| SCHD 100 | $35.95 | $35.71 | -$24.00 (-0.7%) | $33.68 |
+| REZ 1 | $94.98 | $96.75 | +$1.77 (+1.9%) | $92.26 |
+| SGOV 20 | $100.49 | $100.46 | -$0.54 | $95.68 |
+| COWZ 0.03 / EWG 0.02 / FLJP 0.936 | — | — | ~+$0.9 | none (remnants) |
+Cash $24,025.60 (44.1%); ~56% deployed vs 75-90% target.
+
+### What Worked
+- Staged redeploy actually executed: 35.5% -> ~56% deployed (5 of 8 buys), all with 7% trail GTC.
+- Defensive/value sleeve all green; no stop hit, no -7% breach.
+- Stood down Wed/Thu into 10yr>5% and NFP; patience avoided adds before weak tape.
+- Beat a flat S&P (+0.3 pts); Fri AI-led selloff barely dented book.
+
+### What Didn't Work
+- Still 44% cash; deployment ~20+ pts below 75-90% target (4th straight week of cash drag).
+- Phase P&L still -0.96%; no positive-edge alpha, only +0.28%.
+- Entire book is defensive/value; zero growth/AI exposure for a rebound.
+- Fractional remnants (COWZ/EWG/FLJP) still unclosed — 4th week; Monday plan to close was skipped.
+- SCHD remains a small loser, no thesis review.
+
+### Key Lessons
+- Staged-deploy with dated triggers worked (Mon/Tue); event-gated holds (Wed/Thu) stalled it again.
+- Defensives are a hedge, not an engine: flat S&P week hid that book is not positioned for upside.
+- Remnants cost nothing but break rules; close them with a routine step, not an intention.
+
+### Adjustments for Next Week
+- Dec 9 FOMC (hike ~91% priced): post-event, deploy up to 1/3 of cash per tranche toward 75% with leaders, logged thesis, 7% trail.
+- Close COWZ/EWG/FLJP remnants Monday via wrapper `close`.
+- 3 buys left this week's cap only resets Mon; plan up to 6 buys.
+- Review SCHD: cut at -7% ($33.40) or replace with leader.
+- Tighten trails per rule if any position hits +15%.
+
+### Proposed Strategy Changes
+- Carry-over (3rd week of evidence): conditional deployment floor with dated escalation (e.g., if <60% deployed by Wed and VIX<25, add 1/3 of cash). Cash drag appeared in -8.6%, +5.6% and flat S&P regimes. Not applied; human decision.
+- Proposal: add explicit "close sub-1-share remnants within 1 session of fill" check to market-open routine.
+
+### Overall Grade: C
+(+0.28% vs -0.01% S&P, no losses or errors, redeploy progressed, but 44% cash and phase still negative.)
