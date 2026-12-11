@@ -140,3 +140,20 @@ No positions yet. Bot launches tomorrow.
 | XLV | 46 | $182.76 | $179.64 | -2.27% | -143.34 (-1.7%) | $173.48 x4 |
 
 **Notes:** Broad selloff, -$605 (-1.12%); every holding down 1.6-3.5% except SGOV/REZ. SCHD -4.5% vs entry, stop $33.68 (~2% away). No trades today. Cash 44.9% — deployed ~55%, below 75-90% target. No Dec 9 EOD snapshot was logged; Day P&L is vs Alpaca last_equity $54,169.28 (Dec 9 close). Phase P&L on $55,008.02 basis.
+
+## 2026-12-11 — EOD Snapshot (Day N/A, Friday)
+**Portfolio:** $53,389.57 | **Cash:** $24,025.60 (45.0%) | **Day P&L:** -$174.40 (-0.33%) | **Phase P&L:** -$1,618.45 (-2.94%)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| COWZ | 0.03 | $69.69 | $67.10 | -1.02% | -0.08 (-3.7%) | none (remnant) |
+| EWG | 0.02 | $41.67 | $39.41 | -0.40% | -0.05 (-5.4%) | none (remnant) |
+| FLJP | 0.936 | $37.77 | $37.34 | +0.16% | -0.40 (-1.1%) | none (remnant) |
+| REZ | 1 | $94.98 | $95.03 | +0.34% | +0.05 (+0.1%) | $92.84 |
+| SCHD | 100 | $35.95 | $34.06 | -0.84% | -189.00 (-5.3%) | $33.68 |
+| SGOV | 20 | $100.49 | $100.54 | +0.04% | +1.05 (+0.1%) | $95.68 |
+| VTV | 31 | $221.50 | $217.49 | -0.49% | -124.19 (-1.8%) | $211.04 x3 |
+| XLP | 73 | $91.21 | $89.28 | -0.70% | -140.99 (-2.1%) | $87.19 x3 / $89.06 |
+| XLU | 55 | $43.67 | $41.81 | -2.50% | -102.41 (-4.3%) | $41.76 |
+| XLV | 46 | $182.76 | $179.46 | -0.10% | -151.62 (-1.8%) | $173.48 x4 |
+
+**Notes:** Down -$174 (-0.33%); XLU -2.5% worst, now ~0.1% above its $41.76 stop (SCHD ~1% above $33.68; XLP $89.06 stop ~0.2% below). No trades today or this week (0/8 buys). Cash 45.0% — deployed ~55%, below 75-90% target. Phase P&L on $55,008.02 basis. Day P&L vs prior EOD $53,563.97.
