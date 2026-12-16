@@ -195,3 +195,16 @@ No positions yet. Bot launches tomorrow.
 - Unlogged stop fills (14:3xZ): XLP 58 sh @ ~$87.13 (~-4.5% vs $91.48 basis, ~-$253); XLU 55 sh @ $41.77 (-4.4% vs $43.67, ~-$105). Both trailing stops hit.
 - Others: COWZ -6.9% (remnant, near cut), VTV -3.5%, XLV -3.0%, FLJP -2.8%, REZ -0.6%. No winners to tighten; stops intact on REZ/SGOV/VTV/XLV. No theses broken.
 - Open: COWZ 0.03, FLJP 0.936, REZ 1, SGOV 20, VTV 31, XLV 46. Cash ~60%+, deployed well below target.
+
+## 2026-12-16 — EOD Snapshot (Day N/A, Wednesday)
+**Portfolio:** $52,962.61 | **Cash:** $36,079.59 (68.1%) | **Day P&L:** -$13.98 (-0.03%) | **Phase P&L:** -$2,045.41 (-3.72%)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| COWZ | 0.03 | $69.69 | $65.02 | +0.29% | -0.14 (-6.7%) | none (remnant) |
+| FLJP | 0.936 | $37.77 | $36.82 | +0.41% | -0.89 (-2.5%) | none (remnant) |
+| REZ | 1 | $94.98 | $94.68 | +0.27% | -0.30 (-0.3%) | $92.84 |
+| SGOV | 20 | $100.49 | $100.58 | +0.01% | +1.76 (+0.1%) | $95.68 |
+| VTV | 31 | $221.50 | $213.83 | +0.64% | -237.65 (-3.5%) | $211.04 x3 |
+| XLV | 46 | $182.76 | $176.34 | +0.26% | -295.14 (-3.5%) | $173.48 x4 |
+
+**Notes:** Flat day (-$14, -0.03%). Midday: EWG remnant cut at -7.4%; trailing stops filled XLP 58 sh @ ~$87.13 and XLU 55 sh @ $41.77. No buys; 0/8 this week. Cash 68.1%, deployed ~32%, far below 75-90% target. 6 lines (2 remnants). VTV ~1.3% and XLV ~1.6% above stops. Day P&L vs prior EOD $52,976.59. Phase P&L on $55,008.02 basis.
