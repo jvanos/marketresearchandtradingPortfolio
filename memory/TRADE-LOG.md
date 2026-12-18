@@ -226,3 +226,15 @@ No positions yet. Bot launches tomorrow.
 ## 2026-12-18 — Market Open Trades
 - BUY XLV 10 @ ~$176.99 (total 56 sh); 7% trail GTC live (~$164.6); target ~$191 (+7%); R:R ~1:1. Thesis: gated Dec 17 add triggered (XLV ≥$177 at open, tape not in down-leg); catalysts Novo FDA obesity approval + Moderna oncology milestone. Quad-witching: kept small. Buys this week: 1/8.
 - Broad-quality starter (SPY/VOO/QUAL) deferred to next week per research plan.
+
+## 2026-12-18 — EOD Snapshot (Day N/A, Friday)
+**Portfolio:** $53,239.02 | **Cash:** $34,344.54 (64.5%) | **Day P&L:** +$66.00 (+0.12%) | **Phase P&L:** -$1,769.00 (-3.22%)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| COWZ | 0.03 | $69.69 | $67.21 | +1.73% | -0.07 (-3.6%) | none (remnant) |
+| REZ | 1 | $94.98 | $95.03 | -0.06% | +0.05 (+0.1%) | $92.84 |
+| SGOV | 20 | $100.49 | $100.28 | -0.30% | -4.15 (-0.2%) | $95.68 |
+| VTV | 31 | $221.50 | $220.05 | +1.00% | -44.83 (-0.7%) | $211.04 x3 |
+| XLV | 56 | $181.73 | $178.04 | +0.13% | -206.52 (-2.0%) | $173.48 x4 / $166.78 |
+
+**Notes:** Up +$66 (+0.12%). Trades: BUY XLV 10 @ $176.998 (open, 7% trail GTC); SELL FLJP 0.936 sh @ $37.502 (~18:41Z, remnant exit, ~-0.7%, unlogged midday). Buys this week 1/8. Cash 64.5%, deployed ~35%, well below 75-90% target. 5 lines (1 remnant). VTV ~4.1% and XLV ~2.6% above old stops. Day P&L vs prior EOD $53,173.02. Phase P&L on $55,008.02 basis.
