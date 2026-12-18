@@ -528,3 +528,71 @@ Cash $24,025.60 (~45%); ~55% deployed vs 75-90% target.
 
 ### Overall Grade: C+
 (Beat S&P by 1.5 pts with no rule breaches, but -1.9% absolute, zero deployment progress, remnants and a missed EOD log.)
+
+## Week ending 2026-12-18
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $53,428.62 (Dec 11 close, live acct) |
+| Ending portfolio | $53,236.67 (live acct; EOD log $53,239.02) |
+| Week return | -$191.95 (-0.36%); phase -$1,771.35 (-3.22% vs $55,008.02) |
+| S&P 500 week | +3.33% (7,066.17 -> 7,301.33; rebound from Tue correction, Thu +2nd-best day of 2026) |
+| Bot vs S&P | -3.7% (lagged badly) |
+| Trades | 1 buy, 5 exits (W:0 / L:5 / open:1 new) |
+| Win rate | 0% (closed; 0/5) |
+| Best trade | REZ 1 +0.1% open (best closed: FLJP -0.7%) |
+| Worst trade | EWG remnant -7.4% (SCHD -6.4%, XLP -4.5% largest $) |
+| Profit factor | 0.00 (no winners; ~-$620 realized) |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|---|---|---|---|---|
+| SCHD 100 | $35.95 | $33.67 | -$228 (-6.4%) | Mon 7% trail stop |
+| XLP 15 + 58 | $91.21 / $91.48 | $89.04 / $87.13 | ~-$285 (-2.4% / -4.8%) | Mon + Wed trail stops |
+| XLU 55 | $43.67 | $41.77 | -$105 (-4.4%) | Wed trail stop |
+| EWG 0.02 | $41.67 | $38.57 | -$0.06 (-7.4%) | Wed manual -7% cut (remnant) |
+| FLJP 0.936 | $37.77 | $37.50 | -$0.25 (-0.7%) | Fri remnant exit |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|---|---|---|---|---|
+| XLV 56 | $181.73 | $178.04 | -$206.52 (-2.0%) | $173.48 x4 / $166.78 |
+| VTV 31 | $221.50 | $220.05 | -$44.83 (-0.7%) | $211.04 x3 |
+| REZ 1 | $94.98 | $95.03 | +$0.05 | $92.84 |
+| SGOV 20 | $100.49 | $100.28 | -$4.15 (-0.2%) | $95.68 |
+| COWZ 0.03 | $69.69 | $67.21 | -$0.07 | none (remnant) |
+Cash $34,344.54 (64.5%); ~35% deployed vs 75-90% target.
+
+### What Worked
+- Stops executed as designed: no loss past -7%; largest single loss ~-$285 (XLP).
+- Stayed out of Tue correction chop; no wrapper/rule breaches.
+- XLV confirmation add (Fri, small, quad-witching) with 7% trail live.
+- Remnants cleaned up (EWG, FLJP) after 5 weeks.
+
+### What Didn't Work
+- Missed S&P +3.33% rebound: ~35% deployed, ~65% cash, wrong (defensive) sleeve; -3.7 pts relative.
+- Defensive sleeve failed: XLU, XLP, SCHD all stopped out -> defensive/rate-sensitive theme has 3 failed trades.
+- 6th straight week of cash drag; redeploy repeatedly event-gated and never triggered.
+- 0% win rate; stops hit near lows (Mon/Wed), before Thu-Fri rebound.
+- Unlogged stop fills discovered days late (log hygiene).
+
+### Key Lessons
+- Event-gating without a dated floor produced a standing 65% underweight into the biggest up-week in a month.
+- Defensive-only book lags in V-shaped rebounds; no offensive sleeve = no upside capture.
+- Hawkish-Fed regime hurt rate-sensitive defensives (XLU/SCHD/REZ); healthcare/value held.
+
+### Adjustments for Next Week
+- Do not re-buy XLU/XLP/SCHD/REZ (sector rule 11).
+- Stage broad-quality starter (SPY/VOO/QUAL) Mon-Tue, up to 1/3 of cash per tranche, 7% trail; target >=60% deployed by Wed.
+- Close COWZ remnant via wrapper `close` Monday.
+- Log every stop fill same day; EOD snapshot daily.
+- Tighten trails only if +15%/+20% reached; none near.
+
+### Proposed Strategy Changes
+- Carry-over (5th week): conditional deployment floor with dated escalation (e.g., if <60% deployed by Wed and VIX<25, add 1/3 of cash in broad-quality ETFs). Not applied; human decision.
+- Carry-over: "close sub-1-share remnants within 1 session of fill" step in market-open routine.
+- New: add routine step to reconcile Alpaca fills vs log at each EOD.
+
+### Overall Grade: D
+(Absolute -0.36% in a +3.33% week, 0/5 closed, 65% cash, defensive theme failed; no rule breaches.)
