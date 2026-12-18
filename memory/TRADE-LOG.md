@@ -16,6 +16,7 @@ No positions yet. Bot launches tomorrow.
 | 2026-11-30 | XLU | buy | 55 | $43.67 | 7% trail GTC (~$40.6) | $46.7 | 1.0:1 | New starter; utilities top-30% momentum, diversifies defensive sleeve |
 | 2026-12-01 | XLP | buy | 16 | $91.05 | 7% trail GTC (~$84.7) | $97 | 1.0:1 | Add; #1 defensive 1-mo momentum |
 | 2026-12-01 | XLV | buy | 7 | $183.52 | 7% trail GTC (~$170.7) | $196 | 1.0:1 | Small add; top Nov inflows |
+| 2026-12-18 | XLV | buy | 10 | $176.99 | 7% trail GTC (~$164.6) | $191 | 1.0:1 | Confirmation add; Novo FDA + Moderna catalysts, held streak-break level |
 
 ## 2026-12-01 — Market Open Trades
 - BUY XLP 16 @ ~$91.05 (total 73 sh); stop 7% trail GTC (live); target ~$97; R:R ~1:1. Thesis: #1 defensive 1-mo momentum, leading shelter, favorable flows.
@@ -221,3 +222,7 @@ No positions yet. Bot launches tomorrow.
 | XLV | 46 | $182.76 | $178.15 | +1.03% | -211.88 (-2.5%) | $173.48 x4 |
 
 **Notes:** Rebound day, +$210 (+0.40%); VTV +1.9%, XLV +1.0%. No trades today; 0/8 buys this week. Cash 67.9%, deployed ~32%, far below 75-90% target. VTV ~3.1% and XLV ~2.6% above stops. 6 lines (2 remnants). Day P&L vs prior EOD $52,962.61. Phase P&L on $55,008.02 basis.
+
+## 2026-12-18 — Market Open Trades
+- BUY XLV 10 @ ~$176.99 (total 56 sh); 7% trail GTC live (~$164.6); target ~$191 (+7%); R:R ~1:1. Thesis: gated Dec 17 add triggered (XLV ≥$177 at open, tape not in down-leg); catalysts Novo FDA obesity approval + Moderna oncology milestone. Quad-witching: kept small. Buys this week: 1/8.
+- Broad-quality starter (SPY/VOO/QUAL) deferred to next week per research plan.
