@@ -14,6 +14,7 @@ No positions yet. Bot launches tomorrow.
 | 2026-11-30 | XLV | buy | 16 | $183.97 | 7% trail GTC (~$171.1) | $198 | 1.1:1 | Add; #1 defensive by breadth, top inflows |
 | 2026-11-30 | VTV | buy | 13 | $224.1 | 7% trail GTC (~$208.4) | $240 | 1.0:1 | Add; broad value leader |
 | 2026-11-30 | XLU | buy | 55 | $43.67 | 7% trail GTC (~$40.6) | $46.7 | 1.0:1 | New starter; utilities top-30% momentum, diversifies defensive sleeve |
+| 2026-12-21 | VOO | buy | 5 | $673.06 | 7% trail GTC (~$626) | $720 | 1.0:1 | Broad S&P tranche 1; VIX sub-20 gate met, dry powder kept for Wed PCE |
 | 2026-12-01 | XLP | buy | 16 | $91.05 | 7% trail GTC (~$84.7) | $97 | 1.0:1 | Add; #1 defensive 1-mo momentum |
 | 2026-12-01 | XLV | buy | 7 | $183.52 | 7% trail GTC (~$170.7) | $196 | 1.0:1 | Small add; top Nov inflows |
 | 2026-12-18 | XLV | buy | 10 | $176.99 | 7% trail GTC (~$164.6) | $191 | 1.0:1 | Confirmation add; Novo FDA + Moderna catalysts, held streak-break level |
@@ -238,3 +239,6 @@ No positions yet. Bot launches tomorrow.
 | XLV | 56 | $181.73 | $178.04 | +0.13% | -206.52 (-2.0%) | $173.48 x4 / $166.78 |
 
 **Notes:** Up +$66 (+0.12%). Trades: BUY XLV 10 @ $176.998 (open, 7% trail GTC); SELL FLJP 0.936 sh @ $37.502 (~18:41Z, remnant exit, ~-0.7%, unlogged midday). Buys this week 1/8. Cash 64.5%, deployed ~35%, well below 75-90% target. 5 lines (1 remnant). VTV ~4.1% and XLV ~2.6% above old stops. Day P&L vs prior EOD $53,173.02. Phase P&L on $55,008.02 basis.
+
+## 2026-12-21 — Market Open Trades
+- BUY VOO 5 @ $673.058 (~$3,365); 7% trail GTC live (~$626); target ~$720 (+7%); R:R ~1:1. Thesis: vol-settle gate met (VIX ~17.8 sub-20), central-bank cluster cleared, year-end seasonality; broad S&P beta tranche 1 of staged redeploy, small to keep dry powder for Wed PCE. QUAL tranche post-PCE. XLV gated add stood down. Buys this week: 1/8.
