@@ -242,3 +242,16 @@ No positions yet. Bot launches tomorrow.
 
 ## 2026-12-21 — Market Open Trades
 - BUY VOO 5 @ $673.058 (~$3,365); 7% trail GTC live (~$626); target ~$720 (+7%); R:R ~1:1. Thesis: vol-settle gate met (VIX ~17.8 sub-20), central-bank cluster cleared, year-end seasonality; broad S&P beta tranche 1 of staged redeploy, small to keep dry powder for Wed PCE. QUAL tranche post-PCE. XLV gated add stood down. Buys this week: 1/8.
+
+## 2026-12-21 — EOD Snapshot (Day N/A, Monday)
+**Portfolio:** $53,259.47 | **Cash:** $30,979.23 (58.2%) | **Day P&L:** +$20.45 (+0.04%) | **Phase P&L:** -$1,748.55 (-3.18%)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| COWZ | 0.03 | $69.69 | $67.38 | +0.24% | -0.07 (-3.3%) | none (remnant) |
+| REZ | 1 | $94.98 | $95.45 | +0.36% | +0.47 (+0.5%) | $92.84 |
+| SGOV | 20 | $100.49 | $100.30 | +0.01% | -3.80 (-0.2%) | $95.68 |
+| VOO | 5 | $673.06 | $672.68 | +0.30% | -1.89 (-0.1%) | $626.84 |
+| VTV | 31 | $221.50 | $220.71 | +0.30% | -24.37 (-0.4%) | $211.04 x3 |
+| XLV | 56 | $181.73 | $178.06 | +0.01% | -205.40 (-2.0%) | $173.48 x4 / $166.78 |
+
+**Notes:** Flat day (+$20, +0.04%). BUY VOO 5 @ $673.06 (7% trail GTC, tranche 1 of staged redeploy). Buys this week 1/8. Cash 58.2%, deployed ~42%, below 75-90% target. 6 lines (1 remnant). VTV ~4.4% and XLV ~2.6% above old stops. Day P&L vs prior EOD $53,239.02. Phase P&L on $55,008.02 basis.
