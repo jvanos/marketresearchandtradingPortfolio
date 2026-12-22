@@ -260,3 +260,17 @@ No positions yet. Bot launches tomorrow.
 - No planned buys (research = HOLD pre-PCE). 0 new wrapper buys; 1/8 weekly.
 - ⚠️ UNPLANNED BRK.B BUY 19 sh market DAY (id 4d344d41, origin client, bypassed wrapper, no thesis) partially filled 15 sh @ $582.10 (~$8,732, ~16.4% equity) at open. Canceled unfilled 4 sh remainder (would have hit ~20.6% > 20% cap). Placed 7% trailing stop GTC on 15 sh (id 8296bda4). Position kept pending human decision (no logged thesis; Buffett-death/quality context only). Buys this week counted by wrapper may exclude it.
 - Open Positions addendum: BRK.B 15 @ $582.10, stop 7% trail (~$541).
+
+## 2026-12-22 — EOD Snapshot (Day N/A, Tuesday)
+**Portfolio:** $53,289.06 | **Cash:** $22,247.65 (41.8%) | **Day P&L:** +$29.59 (+0.06%) | **Phase P&L:** -$1,718.96 (-3.12%)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| BRK.B | 15 | $582.10 | $584.05 | +1.09% | +29.18 (+0.3%) | $544.01 (7% trail) |
+| COWZ | 0.03 | $69.69 | $67.79 | +0.58% | -0.06 (-2.7%) | none (remnant) |
+| REZ | 1 | $94.98 | $96.41 | +1.00% | +1.43 (+1.5%) | $92.84 |
+| SGOV | 20 | $100.49 | $100.31 | +0.01% | -3.64 (-0.2%) | $95.68 |
+| VOO | 5 | $673.06 | $670.15 | -0.35% | -14.54 (-0.4%) | $626.84 |
+| VTV | 31 | $221.50 | $220.21 | -0.23% | -39.87 (-0.6%) | $211.04 x3 |
+| XLV | 56 | $181.73 | $178.55 | +0.28% | -177.96 (-1.7%) | $173.48 x4 / $168.22 |
+
+**Notes:** Flat day (+$30, +0.06%). No planned trades (research HOLD pre-PCE). UNPLANNED BRK.B market buy 15 sh @ $582.10 (~$8.7k, ~16% equity) originated outside wrapper, no thesis; 4 sh remainder canceled, 7% trail GTC placed; held pending human review. Wrapper-counted buys this week 1/8 (actual 2). Cash 41.8%, deployed ~58%, below 75-90% target. 7 lines (1 remnant). Day P&L vs prior EOD $53,259.47. Phase P&L on $55,008.02 basis.
