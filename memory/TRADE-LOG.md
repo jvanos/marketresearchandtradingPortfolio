@@ -255,3 +255,8 @@ No positions yet. Bot launches tomorrow.
 | XLV | 56 | $181.73 | $178.06 | +0.01% | -205.40 (-2.0%) | $173.48 x4 / $166.78 |
 
 **Notes:** Flat day (+$20, +0.04%). BUY VOO 5 @ $673.06 (7% trail GTC, tranche 1 of staged redeploy). Buys this week 1/8. Cash 58.2%, deployed ~42%, below 75-90% target. 6 lines (1 remnant). VTV ~4.4% and XLV ~2.6% above old stops. Day P&L vs prior EOD $53,239.02. Phase P&L on $55,008.02 basis.
+
+## 2026-12-22 — Market Open Trades
+- No planned buys (research = HOLD pre-PCE). 0 new wrapper buys; 1/8 weekly.
+- ⚠️ UNPLANNED BRK.B BUY 19 sh market DAY (id 4d344d41, origin client, bypassed wrapper, no thesis) partially filled 15 sh @ $582.10 (~$8,732, ~16.4% equity) at open. Canceled unfilled 4 sh remainder (would have hit ~20.6% > 20% cap). Placed 7% trailing stop GTC on 15 sh (id 8296bda4). Position kept pending human decision (no logged thesis; Buffett-death/quality context only). Buys this week counted by wrapper may exclude it.
+- Open Positions addendum: BRK.B 15 @ $582.10, stop 7% trail (~$541).
