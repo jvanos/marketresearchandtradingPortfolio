@@ -596,3 +596,68 @@ Cash $34,344.54 (64.5%); ~35% deployed vs 75-90% target.
 
 ### Overall Grade: D
 (Absolute -0.36% in a +3.33% week, 0/5 closed, 65% cash, defensive theme failed; no rule breaches.)
+
+## Week ending 2026-12-25
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $53,236.67 (Dec 18 close, live acct) |
+| Ending portfolio | $53,663.04 (live acct; Dec 24 close, Dec 25 market closed) |
+| Week return | +$426.37 (+0.80%); phase -$1,344.98 (-2.45% vs $55,008.02) |
+| S&P 500 week | +1.78% (7,301.33 -> 7,430.93; 2nd straight weekly gain, holiday week) |
+| Bot vs S&P | -1.0% (lagged) |
+| Trades | 2 buys, 0 exits (W:0 / L:0 / open:2) |
+| Win rate | n/a (no closed trades) |
+| Best trade | REZ +4.1% open (VOO +1.1%, BRK.B +1.0%) |
+| Worst trade | XLV -0.1% open |
+| Profit factor | n/a (no closed trades) |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|---|---|---|---|---|
+| none | | | | No exits; no stops hit |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|---|---|---|---|---|
+| XLV 56 | $181.73 | $181.48 | -$13.88 (-0.1%) | $173.48 x4 / $168.79 |
+| BRK.B 15 | $582.10 | $587.84 | +$86.03 (+1.0%) | $547.30 (7% trail) |
+| VTV 31 | $221.50 | $223.33 | +$56.85 (+0.8%) | $211.04 x3 |
+| VOO 5 | $673.06 | $680.68 | +$38.11 (+1.1%) | $633.17 |
+| REZ 1 | $94.98 | $98.83 | +$3.85 (+4.1%) | $93.90 |
+| SGOV 20 | $100.49 | $100.37 | -$2.40 (-0.1%) | $95.68 |
+| COWZ 0.03 | $69.69 | $68.65 | -$0.03 | none (remnant) |
+Cash $22,247.64 (41.5%); ~58% deployed vs 75-90% target.
+
+### What Worked
+- Zero stop-outs; all whole-share positions have live 7% trail GTCs.
+- VOO tranche 1 (Mon, VIX<20 gate) added broad beta; +1.1%.
+- Held through hot core PCE (3.4% y/y) without panic; tape absorbed it.
+- Unplanned BRK.B buy caught same day, capped under 20%, stop placed.
+
+### What Didn't Work
+- Still ~42% cash in a +1.78% week; -1.0 pt vs S&P (7th week of cash drag).
+- Tranche-2 redeploy gate (core PCE <=3.3% y/y) failed; deferred again.
+- BRK.B order originated outside wrapper, no thesis (rule 2 breach), unresolved 4 days.
+- Defensive-heavy book (XLV 19%, VTV 13%) lagged tech/comm-svcs leadership.
+
+### Key Lessons
+- Conjunctive event gates keep failing on one leg; dated floors needed.
+- Order origin outside wrapper = governance gap; wrapper gates not enforced for it.
+- Hot data + falling VIX: vol gate was the better signal than the print.
+
+### Adjustments for Next Week
+- Mon Dec 28: fire tranche-2 (VOO/QUAL, ~$3-4k) if tape green and VIX<18.
+- Human to decide BRK.B: log thesis and keep, or cut.
+- Close COWZ remnant via wrapper `close`.
+- Investigate source of non-wrapper BRK.B order; revoke/limit direct API use.
+- Keep no re-buys of XLU/XLP/SCHD (sector rule).
+
+### Proposed Strategy Changes
+- Carry-over (6th week): dated deployment floor (e.g., <60% deployed by Wed and VIX<25 -> add 1/3 of cash in broad-quality ETFs). Human decision.
+- Carry-over: close sub-1-share remnants within 1 session; EOD fill-vs-log reconcile.
+- New: daily check that every order's client origin is the wrapper; alert on any other.
+
+### Overall Grade: C-
+(+0.80% but -1.0 vs S&P; no losses/stops, but 41% cash and an unauthorized off-wrapper buy.)
