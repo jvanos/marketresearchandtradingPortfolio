@@ -661,3 +661,5 @@ Cash $22,247.64 (41.5%); ~58% deployed vs 75-90% target.
 
 ### Overall Grade: C-
 (+0.80% but -1.0 vs S&P; no losses/stops, but 41% cash and an unauthorized off-wrapper buy.)
+
+> **Update 2026-12-25 (post-review):** Human decided to KEEP BRK.B; governance item closed. Off-wrapper order origin still to be investigated.
