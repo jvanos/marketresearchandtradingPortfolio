@@ -358,3 +358,17 @@ No positions yet. Bot launches tomorrow.
 | XLV | 56 | $181.73 | $180.71 | -0.55% | -57.00 (-0.6%) | $173.48 x4 / $170.18 |
 
 **Notes:** Down -$139 (-0.26%); broad pullback (VOO -0.9%, VTV -0.9%). No trades; positions/cash unchanged. Wrapper-counted buys this week 0/8. Cash 41.5%, deployed ~58%, below 75-90% target. 7 lines (1 remnant). BRK.B (unplanned 12-22 buy) still awaiting human review. Day P&L vs prior EOD $53,694.38. Phase P&L on $55,008.02 basis.
+
+## 2026-12-31 — EOD Snapshot (Day N/A, Thursday)
+**Portfolio:** $53,346.30 | **Cash:** $22,247.64 (41.7%) | **Day P&L:** -$209.36 (-0.39%) | **Phase P&L:** -$1,661.72 (-3.02%)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| BRK.B | 15 | $582.10 | $586.68 | -0.79% | +68.63 (+0.8%) | $551.42 (7% trail) |
+| COWZ | 0.03 | $69.69 | $67.38 | -0.28% | -0.07 (-3.3%) | none (remnant) |
+| REZ | 1 | $94.98 | $95.17 | -1.63% | +0.19 (+0.2%) | $94.15 |
+| SGOV | 20 | $100.49 | $100.46 | +0.06% | -0.61 (-0.0%) | $95.68 |
+| VOO | 5 | $673.06 | $664.89 | -0.89% | -40.84 (-1.2%) | $633.17 |
+| VTV | 31 | $221.50 | $219.57 | -0.73% | -59.71 (-0.9%) | $211.04 x3 |
+| XLV | 56 | $181.73 | $179.66 | -0.58% | -115.80 (-1.1%) | $173.48 x4 / $170.18 |
+
+**Notes:** Down -$209 (-0.39%) on year-end broad weakness. No trades; positions/cash unchanged. Wrapper-counted buys this week 0/8. Cash 41.7%, deployed ~58%, below 75-90% target. 7 lines (1 remnant). BRK.B (unplanned 12-22 buy) still awaiting human review. REZ only ~1.1% above its stop. Day P&L vs prior EOD $53,555.66. Phase P&L on $55,008.02 basis. Market closed Jan 1; next open Mon Jan 4.
